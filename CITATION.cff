@@ -1,0 +1,38 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite the archived release and identify the source canvas and column.",
+  "type": "dataset",
+  "title": "直醫歷名・外科（京都大學藏本）轉錄與名冊格位 / Jikii rekimei, Geka: Transcription of an Edo Physician Register",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "version": "0.1.0",
+  "date-released": "2026-12-03",
+  "repository-code": "https://github.com/poplolioi11/jikii-rekimei-geka-kyoto-rb00002850",
+  "url": "https://github.com/poplolioi11/jikii-rekimei-geka-kyoto-rb00002850",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "History of Medicine",
+    "醫學史",
+    "History of Japanese Medicine",
+    "日本醫學史",
+    "History of Surgery",
+    "外科史",
+    "Medical History in Japan",
+    "江戶時代",
+    "Edo Period",
+    "醫家名錄",
+    "Physician Registers",
+    "任官記錄",
+    "Medical Appointments",
+    "俸給",
+    "Stipends",
+    "直醫歷名",
+    "Jikii rekimei"
+  ],
+  "doi": "10.5281/zenodo.24762844"
+}
